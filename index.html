@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101923">
+  <meta name="description" content="Explore Lakshmi's journey through education, learning and five years as a Gram Volunteer.">
+  <title>The Journey of Lakshmi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <aside class="side-rail" aria-label="Site navigation">
+    <a class="rail-brand" href="#home" aria-label="Lakshmi home"><span class="rail-monogram">L</span></a>
+    <span class="rail-word">LAKSHMI</span>
+    <span class="rail-divider"></span>
+    <a href="#home" class="rail-icon" aria-label="Home">⌂</a>
+    <span class="rail-label">THE JOURNEY</span>
+    <span class="rail-bottom">LEARNING · GROWTH</span>
+  </aside>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">L</span><span>LAKSHMI</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#journey">Journey</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a></nav>
+  </header>
+  <main>
+    <section class="story-hero" id="home">
+      <div class="hero-grain"></div><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="story-intro">
+        <div class="eyebrow"><span class="eyebrow-line"></span> AN INTERACTIVE STORY</div>
+        <div class="hero-monogram" aria-hidden="true">L</div>
+        <h1 class="hero-name"><span>THE JOURNEY</span><span class="hero-name-second">OF <em>LAKSHMI</em></span></h1>
+        <p class="hero-title">A Story of Learning,<br>Experience <em>&amp;</em> Growth.</p>
+        <p class="hero-copy">An MBA graduate with five years of Gram Volunteer experience, bringing a people-focused perspective and a commitment to continuous professional growth.</p>
+        <a class="button button-gold start-journey" href="#journey">Start Journey <span>↓</span></a>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-cue-line"></span><span>SCROLL TO EXPLORE</span></a>
+      <span class="hero-side-note">LEARNING · EXPERIENCE · GROWTH</span>
+    </section>
+
+    <section class="journey-showcase section-dark" id="journey" aria-labelledby="journey-heading">
+      <div class="journey-info">
+        <span class="section-index">01 — THE JOURNEY</span>
+        <h2 id="journey-heading">A path through<br><em>every chapter.</em></h2>
+        <p class="journey-invitation">Five milestones trace a story of learning and experience. Choose any gold marker to explore.</p>
+        <div class="selected-card" aria-live="polite" aria-atomic="true">
+          <div class="selected-card-top"><span id="panel-kicker">A NOTE BEFORE WE BEGIN</span><span id="panel-year">✳</span></div>
+          <h3 id="panel-title">A journey shaped<br>by <em>every chapter.</em></h3>
+          <p id="panel-copy">Five milestones trace a path through education and experience. Choose any marker along the golden ribbon to explore.</p>
+          <div class="selected-card-foot"><span></span><strong id="panel-detail">SELECT A MILESTONE TO BEGIN</strong></div>
+        </div>
+      </div>
+      <div class="journey-art">
+        <div class="art-caption"><span>THE PATH SO FAR</span><i></i><span>01 — 05</span></div>
+        <svg class="journey-ribbon" viewBox="0 0 1400 760" preserveAspectRatio="none" role="img" aria-label="A sweeping golden ribbon connecting five milestones">
+          <defs>
+            <linearGradient id="gold-road" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#70552f"/><stop offset=".13" stop-color="#e1c781"/><stop offset=".27" stop-color="#9f7840"/><stop offset=".47" stop-color="#f0d997"/><stop offset=".62" stop-color="#b48d4f"/><stop offset=".78" stop-color="#e4cb89"/><stop offset="1" stop-color="#806238"/></linearGradient>
+            <linearGradient id="gold-edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0bd" stop-opacity=".82"/><stop offset=".38" stop-color="#f4dda2" stop-opacity=".7"/><stop offset=".62" stop-color="#755a33" stop-opacity=".68"/><stop offset="1" stop-color="#392c1d" stop-opacity=".8"/></linearGradient>
+            <filter id="ribbon-shadow" x="-25%" y="-35%" width="150%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="11" result="blur"/><feOffset dy="17" dx="4" result="offset"/><feComponentTransfer><feFuncA type="linear" slope=".62"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <filter id="marker-glow" x="-300%" y="-300%" width="700%" height="700%"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <path class="ribbon-shadow" d="M210 405 C275 180 445 111 690 141 C880 164 973 238 1080 206 C1183 175 1296 215 1308 327 C1320 435 1226 479 1122 447 C1003 410 957 330 845 329 C722 328 690 449 790 520 C900 599 1115 585 1212 522 C1319 453 1375 514 1333 603 C1287 701 1119 714 957 679 C788 643 682 569 589 542 C491 513 402 570 309 559 C191 544 148 485 210 405 Z"/>
+          <path class="ribbon-body" pathLength="1000" d="M210 405 C275 180 445 111 690 141 C880 164 973 238 1080 206 C1183 175 1296 215 1308 327 C1320 435 1226 479 1122 447 C1003 410 957 330 845 329 C722 328 690 449 790 520 C900 599 1115 585 1212 522 C1319 453 1375 514 1333 603 C1287 701 1119 714 957 679 C788 643 682 569 589 542 C491 513 402 570 309 559 C191 544 148 485 210 405 Z"/>
+          <path class="ribbon-highlight" d="M210 405 C275 180 445 111 690 141 C880 164 973 238 1080 206 C1183 175 1296 215 1308 327 C1320 435 1226 479 1122 447 C1003 410 957 330 845 329 C722 328 690 449 790 520 C900 599 1115 585 1212 522 C1319 453 1375 514 1333 603 C1287 701 1119 714 957 679 C788 643 682 569 589 542 C491 513 402 570 309 559 C191 544 148 485 210 405 Z"/>
+        </svg>
+        <div class="milestones" role="group" aria-label="Explore Lakshmi's journey milestones">
+          <button class="milestone milestone-1" data-step="0" aria-pressed="false"><span class="marker"></span><span class="connector"></span><span class="milestone-box"><b>01 <i>— 2000</i></b><strong>SCHOOL</strong><small>Ramakrishna Mission School</small></span></button>
+          <button class="milestone milestone-2" data-step="1" aria-pressed="false"><span class="marker"></span><span class="connector"></span><span class="milestone-box"><b>02 <i>— 2002</i></b><strong>INTERMEDIATE</strong><small>Sri Chaitanya</small></span></button>
+          <button class="milestone milestone-3" data-step="2" aria-pressed="false"><span class="marker"></span><span class="connector"></span><span class="milestone-box"><b>03 <i>— 2005</i></b><strong>DEGREE</strong><small>Institution to be confirmed</small></span></button>
+          <button class="milestone milestone-4" data-step="3" aria-pressed="false"><span class="marker"></span><span class="connector"></span><span class="milestone-box"><b>04 <i>— ACADEMIC CHAPTER</i></b><strong>MBA</strong><small>VIPs · year not provided</small></span></button>
+          <button class="milestone milestone-5" data-step="4" aria-pressed="false"><span class="marker"></span><span class="connector"></span><span class="milestone-box"><b>05 <i>— FIVE YEARS</i></b><strong>PROFESSIONAL EXPERIENCE</strong><small>Gram Volunteer</small></span></button>
+        </div>
+        <div class="art-hint"><span class="hint-pulse"></span> SELECT A GOLD MARKER TO EXPLORE</div>
+      </div>
+    </section>
+
+    <section class="about section-light" id="about"><div class="section-shell about-grid"><div class="about-kicker reveal"><span class="section-index">01 — ABOUT</span><span class="vertical-rule"></span><span class="muted-small">A little about the journey</span></div><div class="about-main reveal"><h2>People.<br><em>Purpose.</em><br>Progress.</h2><div class="about-aside"><span class="gold-dash"></span><p>Lakshmi’s path brings together an educational foundation, postgraduate learning and five years of people-focused experience.</p><p class="about-note">A story still unfolding, shaped by curiosity and a steady commitment to growth.</p></div></div><div class="about-foot"><span>EDUCATION</span><i></i><span>COMMUNITY</span><i></i><span>CONTINUOUS LEARNING</span></div></div></section>
+
+    <section class="education section-light" id="education"><div class="section-shell"><div class="section-heading light-heading reveal"><div><span class="section-index">02 — EDUCATION</span><h2>Built on a love<br>of <em>learning.</em></h2></div><p>Four steps in education, each marking a new chapter in Lakshmi’s continued learning.</p></div><div class="education-grid">
+      <article class="education-card reveal"><div class="edu-top"><span>01</span><span class="edu-icon">⌂</span></div><div class="edu-bottom"><span class="edu-level">SCHOOL · 2000</span><h3>Ramakrishna<br>Mission School</h3><p>The beginning of an educational journey and a foundation for future learning.</p></div></article>
+      <article class="education-card reveal"><div class="edu-top"><span>02</span><span class="edu-icon">◈</span></div><div class="edu-bottom"><span class="edu-level">INTERMEDIATE · 2002</span><h3>Sri Chaitanya</h3><p>A continuing chapter of academic learning and development.</p></div></article>
+      <article class="education-card reveal"><div class="edu-top"><span>03</span><span class="edu-icon">◇</span></div><div class="edu-bottom"><span class="edu-level">DEGREE · 2005</span><h3>Degree</h3><p>Completed in 2005. <span class="edit-placeholder">[Institution name to be confirmed]</span></p></div></article>
+      <article class="education-card education-featured reveal"><div class="edu-top"><span>04</span><span class="edu-icon">✳</span></div><div class="edu-bottom"><span class="edu-level">POSTGRADUATE EDUCATION</span><h3>MBA<br><em>at VIPs</em></h3><p>An important stage in Lakshmi’s academic journey and continued development.</p><span class="edu-arrow">YEAR NOT PROVIDED</span></div></article>
+    </div></div></section>
+
+    <section class="experience section-dark" id="experience"><div class="section-shell experience-grid"><div class="experience-copy reveal"><span class="section-index">03 — EXPERIENCE</span><h2>Grounded in<br><em>people &amp; purpose.</em></h2><p>Five years as a Gram Volunteer have been an important part of Lakshmi’s professional journey, bringing exposure to people-focused and community-oriented work.</p><a class="text-link text-link-light" href="#contact">Continue the conversation <span>↗</span></a></div><div class="experience-number reveal"><span class="number-outline">05</span><div class="number-label"><span>YEARS</span><i></i><span>GRAM VOLUNTEER</span></div><div class="experience-stamp">A PEOPLE<br>FOCUSED<br>JOURNEY <b>✳</b></div></div></div></section>
+
+    <section class="strengths section-light"><div class="section-shell strengths-layout"><div class="strengths-intro reveal"><span class="section-index">04 — PERSONAL QUALITIES</span><h2>Room to<br><em>grow.</em></h2><p>A thoughtful journey keeps making space for new perspectives, skills and possibilities.</p><span class="suggestion-note">Suggested strengths are ready to be confirmed and personalized.</span></div><div class="strength-list"><div class="strength-row reveal"><span>01</span><span class="strength-mark">↗</span><strong>Communication</strong><small>Suggested</small></div><div class="strength-row reveal"><span>02</span><span class="strength-mark">◌</span><strong>Public Interaction</strong><small>Suggested</small></div><div class="strength-row reveal"><span>03</span><span class="strength-mark">✳</span><strong>Community Engagement</strong><small>Suggested</small></div><div class="strength-row reveal"><span>04</span><span class="strength-mark">⌘</span><strong>Team Coordination</strong><small>Suggested</small></div><div class="strength-row reveal"><span>05</span><span class="strength-mark">◇</span><strong>Organisation</strong><small>Suggested</small></div><div class="strength-row reveal"><span>06</span><span class="strength-mark">＋</span><strong>Problem Solving</strong><small>Suggested</small></div><div class="strength-row reveal"><span>07</span><span class="strength-mark">◷</span><strong>Time Management</strong><small>Suggested</small></div><div class="strength-row reveal"><span>08</span><span class="strength-mark">↗</span><strong>Leadership</strong><small>Suggested</small></div></div></div></section>
+
+    <section class="highlights section-sand"><div class="section-shell highlight-layout"><div class="reveal"><span class="section-index">05 — HIGHLIGHTS</span><h2>Moments worth<br><em>remembering.</em></h2></div><div class="highlight-empty reveal"><span class="empty-spark">✳</span><div><h3>Your story, still unfolding.</h3><p>A space for awards, certifications and important milestones. Add confirmed details here when they’re ready to share.</p><span class="empty-label">READY FOR YOUR HIGHLIGHTS</span></div></div></div></section>
+
+    <section class="vision section-dark"><div class="vision-orbit"></div><div class="section-shell vision-content reveal"><span class="section-index">A NOTE ON WHAT’S NEXT</span><span class="vision-star">✳</span><h2>The Journey<br><em>Continues.</em></h2><p>With every new experience comes another chance to learn, grow and move forward with purpose.</p><a class="button button-outline" href="#contact">Let’s connect <span>↗</span></a></div><span class="vision-side">ALWAYS IN PROGRESS · ALWAYS IN MOTION</span></section>
+
+    <section class="contact section-light" id="contact"><div class="section-shell contact-layout"><div class="contact-intro reveal"><span class="section-index">06 — CONTACT</span><h2>Every good story<br>starts with a <em>hello.</em></h2><p>Reach Lakshmi by phone or email.</p></div><div class="contact-details reveal"><div class="contact-item"><span>EMAIL</span><strong><a href="mailto:sri111lakshmi@gmail.com">sri111lakshmi@gmail.com</a></strong></div><div class="contact-item"><span>PHONE</span><strong><a href="tel:9703534872">9703534872</a></strong></div></div></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">L</span><span>LAKSHMI</span></a><div class="footer-contact" aria-label="Contact Lakshmi"><a href="tel:9703534872">9703534872</a><a href="mailto:sri111lakshmi@gmail.com">sri111lakshmi@gmail.com</a></div><span>AN ONGOING STORY <b>✳</b> © 2026</span><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+</body>
+</html>
